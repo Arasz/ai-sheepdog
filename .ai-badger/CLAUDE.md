@@ -4,7 +4,7 @@ C# .NET 10 CLI agent harness distributed as a dotnet tool: agent loop, tool regi
 
 > Domain: A minimal LLM agent harness — the software layer that turns a language model into a working agent: orchestration loop, tool execution, context management, and state.
 > Stacks: dotnet, github, ts, node
-> Scaffolded by ai-badger 0.219.0. Source of truth for this file: `.ai-badger/CLAUDE.md`.
+> Scaffolded by ai-badger 0.223.0. Source of truth for this file: `.ai-badger/CLAUDE.md`.
 
 ## Commands
 
@@ -67,7 +67,7 @@ isolate in-progress notes and consolidate on finish; `share_memory` promotes dur
 facts. Keep the docs directory searchable: check `get_watch_status`, then `add_watch`
 (projectId + absolute path) when no watch exists.
 
-Decision tools before 2.6.1 commit but Claude Code rejects the reply (null fields marked required): do not retry — verify and continue with `ai-raccoon decisions task register|record|get|query|export|preview`.
+Decision tools before 2.6.1 commit but Claude Code rejects the reply (null fields marked required): do not retry — verify and continue with `racmem decisions task register|record|get|query|export|preview`.
 
 <!-- Playwright MCP tools -->
 ## MCP Tools: playwright
