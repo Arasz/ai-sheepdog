@@ -6,7 +6,7 @@ C# .NET 10 CLI agent harness distributed as a dotnet tool: agent loop, tool regi
 
 > Domain: A minimal LLM agent harness — the software layer that turns a language model into a working agent: orchestration loop, tool execution, context management, and state.
 > Stacks: dotnet, github, ts, node
-> Scaffolded by ai-badger 0.223.0. Source of truth for this file: `.ai-badger/HERMES.md`.
+> Scaffolded by ai-badger 0.224.0. Source of truth for this file: `.ai-badger/HERMES.md`.
 
 ## Commands
 
